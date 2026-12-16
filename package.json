@@ -1,0 +1,1 @@
+{"dependencies":{"@capacitor/android":"^6.0.0","@capacitor/core":"^6.0.0"},"description":"百歲人生相簿：輸入出生年月日與照片，呈現 0 到 100 歲每一年","devDependencies":{"@capacitor/cli":"^6.0.0"},"name":"life-album-app","scripts":{"open:android":"cap open android","sync":"cap sync"},"version":"1.0.0"}
